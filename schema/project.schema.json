@@ -116,6 +116,14 @@
       },
       "additionalProperties": false
     },
+    "skills": {
+      "description": "Skills this project demonstrates, e.g. Fusion, C++, KiCad. Shown on /about.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
     "status": {
       "type": "string",
       "enum": [
