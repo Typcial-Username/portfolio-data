@@ -82,6 +82,17 @@ export const ProjectSchema = z.object({
   media: MediaSchema.optional(),
   files: Files.optional(),
 
+  url: z
+    .url()
+    .optional()
+    .describe("Live site for projects that have one, e.g. https://tailstory.co"),
+  skills: z
+    .array(z.string().min(1))
+    .optional()
+    .describe(
+      "Skills this project demonstrates, e.g. Fusion, C++, KiCad. Shown on /about."
+    ),
+
   status: Status.optional(),
   visibility: z.enum(["public", "private"]).optional(),
 });

@@ -116,6 +116,19 @@
       },
       "additionalProperties": false
     },
+    "url": {
+      "description": "Live site for projects that have one, e.g. https://tailstory.co",
+      "type": "string",
+      "format": "uri"
+    },
+    "skills": {
+      "description": "Skills this project demonstrates, e.g. Fusion, C++, KiCad. Shown on /about.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
     "status": {
       "type": "string",
       "enum": [
