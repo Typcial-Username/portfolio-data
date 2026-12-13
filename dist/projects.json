@@ -453,6 +453,22 @@
       }
     },
     {
+      "id": "tailstory",
+      "title": "TailStory",
+      "description": "Every airplane has a story. Enter a tail number and get the aircraft's history, built from FAA registry and NTSB records.",
+      "url": "https://tailstory.co",
+      "skills": [
+        "TypeScript",
+        "Next.js",
+        "Bun",
+        "PostgreSQL",
+        "Drizzle"
+      ],
+      "status": "in-progress",
+      "visibility": "public",
+      "github": null
+    },
+    {
       "id": "ultrasonic_alarm_clock",
       "title": "Ultrasonic Alarm Clock",
       "description": "An alarm clock using ultrasonic transducers to produce directional sound to specifically wake specific people instead of the entire room.",
